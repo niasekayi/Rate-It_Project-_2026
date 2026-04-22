@@ -1,0 +1,11 @@
+flowchart TD
+  UI[Streamlit UI<br/>pawpal/app.py] -->|owner/pets/tasks| SCHED[Scheduler<br/>pawpal_system.py]
+  UI -->|user request| AGENT[PawPal AI Agent<br/>pawpal/ai/agent.py]
+  AGENT --> VALIDATE[Input validation<br/>pawpal/ai/guardrails.py]
+  AGENT --> RETRIEVE[RAG Retriever (TF-IDF)<br/>pawpal/ai/rag.py]
+  RETRIEVE --> KB[Local knowledge base<br/>pawpal/knowledge/*.md]
+  AGENT --> LLM[LLM JSON generator<br/>pawpal/ai/llm.py]
+  LLM --> CHECK[Output checks<br/>JSON + safety scan]
+  CHECK --> UI
+  EVAL[Eval harness<br/>pawpal/eval/run_eval.py] --> AGENT
+

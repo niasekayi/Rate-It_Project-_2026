@@ -1,18 +1,32 @@
 """
-Run PawPal+ from the Desktop project folder:
+Repo entrypoint for PawPal AI.
 
-    cd "C:\\Users\\niase\\OneDrive\\Desktop\\AI PROJECT_NIA GREENE"
-    python main.py
+Student note:
+This file exists mostly for convenience (and to fix the deleted `main.py` in the repo root).
+The real UI is Streamlit (`pawpal/app.py`).
 """
 
-import runpy
-import sys
-from pathlib import Path
+from __future__ import annotations
 
-_SCRIPT = Path(__file__).resolve().parent / "rateit-ai" / "pawpal" / "main.py"
-if not _SCRIPT.is_file():
-    raise SystemExit(f"Missing PawPal+ entrypoint: {_SCRIPT}")
-_ROOT = _SCRIPT.parent
-if str(_ROOT) not in sys.path:
-    sys.path.insert(0, str(_ROOT))
-runpy.run_path(str(_SCRIPT), run_name="__main__")
+import sys
+
+
+def main() -> None:
+    print("PawPal AI")
+    print("-" * 60)
+    print("To run the UI:")
+    print("  cd pawpal")
+    print("  streamlit run app.py")
+    print()
+    print("To run tests:")
+    print("  cd pawpal")
+    print("  python -m pytest")
+    print()
+    print("To run the eval harness:")
+    print("  cd pawpal")
+    print("  python -m eval.run_eval")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
