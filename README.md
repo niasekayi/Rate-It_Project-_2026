@@ -190,7 +190,7 @@ Confidence: 40%  (auto-lowered by safety guardrail)
 
 ## Loom walkthrough
 
-[![PawPal AI Walkthrough](https://cdn.loom.com/sessions/thumbnails/3062852faad64d95942be07dbdc6fb0a-with-play.gif)](https://www.loom.com/share/3062852faad64d95942be07dbdc6fb0a)
+**[▶ Watch the PawPal AI walkthrough on Loom](https://www.loom.com/share/3062852faad64d95942be07dbdc6fb0a)**
 
 ---
 
