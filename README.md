@@ -27,6 +27,8 @@ PawPal AI is a **pet care planning assistant** with a pastel Streamlit UI. It he
 
 ## System architecture diagram
 
+![System Architecture](assets/architecture.png)
+
 ```mermaid
 flowchart TD
   UI[Streamlit UI\npawpal/app.py] -->|owner + pets + tasks| SCHED[Scheduler\npawpal_system.py]
